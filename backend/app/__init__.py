@@ -1,0 +1,1 @@
+"""Bilimdon Arena application package."""

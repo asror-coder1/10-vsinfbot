@@ -1,0 +1,31 @@
+from app.db.models.entities import (
+    Achievement,
+    Admin,
+    AdminRole,
+    AnswerOption,
+    AuditLog,
+    Category,
+    CoinTransaction,
+    DailyParticipation,
+    Duel,
+    DuelParticipant,
+    Notification,
+    Question,
+    Quiz,
+    QuizAnswer,
+    QuizSession,
+    Reward,
+    SystemSetting,
+    Team,
+    TeamMember,
+    TeamScore,
+    User,
+    UserAchievement,
+)
+
+__all__ = [
+    "Achievement", "Admin", "AdminRole", "AnswerOption", "AuditLog", "Category",
+    "CoinTransaction", "DailyParticipation", "Duel", "DuelParticipant", "Notification",
+    "Question", "Quiz", "QuizAnswer", "QuizSession", "Reward", "SystemSetting",
+    "Team", "TeamMember", "TeamScore", "User", "UserAchievement",
+]
